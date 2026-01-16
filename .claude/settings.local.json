@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:localhost)",
+      "Bash(dir \"C:\\\\Claude\\\\Okyaku.com\\\\Assets\")",
+      "Bash(npm create:*)",
+      "Bash(npm install:*)",
+      "Bash(npx tailwindcss:*)",
+      "Bash(copy \"C:\\\\Claude\\\\Okyaku.com\\\\Assets\\\\favicon.svg\" \"C:\\\\Claude\\\\Okyaku.com\\\\website\\\\public\"\")",
+      "Bash(copy \"C:\\\\Claude\\\\Okyaku.com\\\\Assets\\\\og-image.svg\" \"C:\\\\Claude\\\\Okyaku.com\\\\website\\\\public\"\")",
+      "Bash(npm run build:*)",
+      "Bash(npm uninstall:*)",
+      "Bash(npm run dev:*)",
+      "Bash(git init:*)",
+      "Bash(git remote add:*)",
+      "Bash(dir:*)",
+      "Bash(findstr:*)"
+    ]
+  }
+}
